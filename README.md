@@ -16,6 +16,7 @@ Al graficar la distribución de los salarios estandarizados, descubrimos que el 
 * **La Cola Larga (Sueldos > $200,000 USD):** Son anomalías reales pero escasas, reservadas para puestos directivos o roles de alta especialización en empresas gigantes tecnológicas.
 
 ## 3. Habilidades Premium vs. Herramientas Tradicionales
+![Comparativa de Habilidades y Salarios](comparativa_habilidades_salarios.png)
 Comparamos el impacto en el salario mediana de las tres herramientas reina del análisis de datos (SQL, Python y Excel) basándonos en los requisitos del título del puesto:
 
 * **Excel (238 vacantes / Mediana: $64,480 USD):** Sigue siendo la herramienta más solicitada en volumen debido a la operación diaria de las empresas, pero es la que tiene la mediana salarial más baja, atrapada en el primer escalón del mercado.
